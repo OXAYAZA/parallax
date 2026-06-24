@@ -14,7 +14,7 @@
   "author": "OXAYAZA",
   "license": "CC BY-SA 4.0",
   "devDependencies": {
-    "@babel/core": "7.10.2",
+    "@babel/core": "7.29.6",
     "@babel/preset-env": "7.10.2",
     "gulp-babel": "8.0.0",
     "gulp-rename": "2.0.0",
